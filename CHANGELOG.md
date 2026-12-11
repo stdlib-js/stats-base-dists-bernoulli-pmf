@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-27)
+## Unreleased (2026-12-11)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`4cc9668`](https://github.com/stdlib-js/stdlib/commit/4cc966878ea5e935ea81df442674af9224183075) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/pmf` [(#17319)](https://github.com/stdlib-js/stdlib/pull/17319) _(by Razeen Shaheed)_
 -   [`cc13fdd`](https://github.com/stdlib-js/stdlib/commit/cc13fdde995ccedaf6ecc5f7f02ed94872aa63a2) - **test:** migrate `stats/base/dists/bernoulli/pmf` to ULP-based assertions [(#15515)](https://github.com/stdlib-js/stdlib/pull/15515) _(by Philipp Burckhardt)_
 
 </details>
@@ -24,9 +25,10 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
 -   Philipp Burckhardt
+-   Razeen Shaheed
 
 </section>
 
